@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "M. Riski P. — Programmer & Calon Data Analyst",
+    "description": "Portofolio personal M. Riski P., mahasiswa Ilmu Komputer dan Programmer yang berfokus pada Next.js, Laravel, Python, serta Data Analysis."
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "skills": "Keahlian",
+    "projects": "Karya",
+    "experience": "Pengalaman",
+    "certifications": "Sertifikat",
+    "contact": "Kontak",
+    "letsTalk": "Mari Diskusi",
+    "resume": "Unduh CV",
+    "switchLanguageLabel": "Ganti bahasa"
+  },
+  "hero": {
+    "greeting": "Hai, saya",
+    "role": "Programmer & Calon Data Analyst",
+    "summary": "Seorang yang antusias memahami kemajuan teknologi dan tertarik di dunia IT. Saya membangun aplikasi web fungsional dengan Next.js & Laravel serta mengolah data menggunakan Python.",
+    "primaryCta": "Lihat Karya Saya",
+    "downloadResume": "Unduh CV"
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "summary": "Saya adalah mahasiswa aktif Ilmu Komputer FMIPA Universitas Lampung (2023–sekarang) yang berkomitmen berkembang sebagai Programmer sekaligus Data Analyst. Selain membangun sistem web, saya aktif menjadi asisten mata kuliah Matematika, Matematika Diskrit, dan Aljabar Linear.",
+    "traits": [
+      "Pemecah Masalah",
+      "Berpikir Analitis",
+      "Peduli Clean Code",
+      "Terus Belajar",
+      "Asisten Mata Kuliah",
+      "Rasa Ingin Tahu Tinggi"
+    ]
+  },
+  "skills": {
+    "title": "Keahlian & Teknologi"
+  },
+  "projects": {
+    "title": "Karya Pilihan",
+    "viewAll": "Lihat Semua Proyek",
+    "filterAll": "Semua",
+    "filterFullstack": "Fullstack",
+    "filterFrontend": "Frontend",
+    "filterWebApp": "Web App",
+    "viewCaseStudy": "Studi Kasus",
+    "liveDemo": "Demo",
+    "sourceCode": "GitHub",
+    "backToProjects": "Kembali ke semua proyek",
+    "caseStudy": {
+      "overview": "Ringkasan",
+      "problem": "Masalah",
+      "solution": "Solusi & Arsitektur",
+      "features": "Fitur Utama",
+      "outcome": "Hasil & Dampak",
+      "techStack": "Tech Stack",
+      "role": "Peran",
+      "year": "Tahun"
+    }
+  },
+  "experience": {
+    "title": "Pengalaman",
+    "certHeading": "Sertifikasi & Kredensial",
+    "verifyCredential": "Verifikasi",
+    "credentialId": "ID"
+  },
+  "process": {
+    "title": "Proses Kerja",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Discover",
+        "description": "Memahami masalah secara mendalam."
+      },
+      {
+        "number": "02",
+        "title": "Design",
+        "description": "Merancang solusi yang sederhana."
+      },
+      {
+        "number": "03",
+        "title": "Develop",
+        "description": "Menulis kode bersih & fitur utama."
+      },
+      {
+        "number": "04",
+        "title": "Deploy",
+        "description": "Menguji menyeluruh lalu rilis."
+      },
+      {
+        "number": "05",
+        "title": "Improve",
+        "description": "Memantau, iterasi, dan tingkatkan."
+      }
+    ]
+  },
+  "contact": {
+    "titlePrefix": "Mari bangun sesuatu yang bermakna",
+    "titleAccent": "bersama.",
+    "subtitle": "Terbuka untuk peluang kerja penuh waktu, proyek freelance pilihan, maupun kolaborasi teknis.",
+    "connectHeading": "Mari Terhubung",
+    "copyEmail": "Salin",
+    "copiedEmail": "Tersalin!",
+    "resumeCta": "Unduh CV",
+    "toggleForm": "Kirim pesan",
+    "form": {
+      "nameLabel": "Nama",
+      "namePlaceholder": "Budi Santoso",
+      "emailLabel": "Email",
+      "emailPlaceholder": "budi@perusahaan.com",
+      "subjectLabel": "Subjek",
+      "subjectPlaceholder": "Diskusi proyek atau peluang kerja",
+      "messageLabel": "Pesan",
+      "messagePlaceholder": "Ceritakan tentang proyek, jadwal, atau posisi yang ditawarkan...",
+      "submit": "Kirim Pesan",
+      "sending": "Mengirim...",
+      "success": "Pesan terkirim! Terima kasih sudah menghubungi — saya akan segera membalas.",
+      "error": "Pesan belum dapat dikirim saat ini. Silakan gunakan email langsung.",
+      "validationError": "Mohon lengkapi semua kolom dengan alamat email yang valid."
+    }
+  },
+  "footer": {
+    "rights": "Hak cipta dilindungi."
+  }
+}

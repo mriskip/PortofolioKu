@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "title": "M. Riski P. — Programmer & Aspiring Data Analyst",
+    "description": "Personal portfolio of M. Riski P., a Computer Science student and Programmer passionate about Next.js, Laravel, Python, and Data Analysis."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Work",
+    "experience": "Experience",
+    "certifications": "Certs",
+    "contact": "Contact",
+    "letsTalk": "Let's Talk",
+    "resume": "Download CV",
+    "switchLanguageLabel": "Switch language"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Programmer & Aspiring Data Analyst",
+    "summary": "A tech enthusiast exploring modern software engineering and data-driven problem solving. I build practical web applications with Next.js & Laravel and analyze data with Python.",
+    "primaryCta": "View My Work",
+    "downloadResume": "Download CV"
+  },
+  "about": {
+    "title": "About Me",
+    "summary": "I am an active Computer Science student at Universitas Lampung (2023–present) who is deeply curious about technological progress. Alongside developing web systems, I actively mentor peers in Mathematics, Discrete Math, and Linear Algebra while sharpening my skills in Programming and Data Analysis.",
+    "traits": [
+      "Problem Solver",
+      "Analytical Thinker",
+      "Clean Code Advocate",
+      "Always Learning",
+      "Lab & Course Assistant",
+      "Curious Mind"
+    ]
+  },
+  "skills": {
+    "title": "Skills & Technologies"
+  },
+  "projects": {
+    "title": "Selected Work",
+    "viewAll": "View All Projects",
+    "filterAll": "All",
+    "filterFullstack": "Fullstack",
+    "filterFrontend": "Frontend",
+    "filterWebApp": "Web App",
+    "viewCaseStudy": "Case Study",
+    "liveDemo": "Live Demo",
+    "sourceCode": "GitHub",
+    "backToProjects": "Back to all projects",
+    "caseStudy": {
+      "overview": "Overview",
+      "problem": "The Problem",
+      "solution": "Solution & Architecture",
+      "features": "Key Features",
+      "outcome": "Outcome & Impact",
+      "techStack": "Tech Stack",
+      "role": "Role",
+      "year": "Year"
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "certHeading": "Certifications & Credentials",
+    "verifyCredential": "Verify",
+    "credentialId": "ID"
+  },
+  "process": {
+    "title": "My Process",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Discover",
+        "description": "Understand the problem deeply."
+      },
+      {
+        "number": "02",
+        "title": "Design",
+        "description": "Plan and craft simple solutions."
+      },
+      {
+        "number": "03",
+        "title": "Develop",
+        "description": "Write clean code and build features."
+      },
+      {
+        "number": "04",
+        "title": "Deploy",
+        "description": "Test thoroughly and launch."
+      },
+      {
+        "number": "05",
+        "title": "Improve",
+        "description": "Monitor, iterate, and refine."
+      }
+    ]
+  },
+  "contact": {
+    "titlePrefix": "Let's build something meaningful",
+    "titleAccent": "together.",
+    "subtitle": "Open to full-time roles, selective freelance engagements, and technical collaborations.",
+    "connectHeading": "Let's Connect",
+    "copyEmail": "Copy",
+    "copiedEmail": "Copied!",
+    "resumeCta": "Download CV",
+    "toggleForm": "Send a message",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Email",
+      "emailPlaceholder": "jane@company.com",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Project inquiry or role opportunity",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me about your project, timeline, or role...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent! Thank you for reaching out — I will reply shortly.",
+      "error": "Unable to send message right now. Please use the direct email link instead.",
+      "validationError": "Please fill in all fields with a valid email address."
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
